@@ -1,6 +1,6 @@
 # TSI-MUZ — budżet, dokumenty i terminy
 
-**Wersja 1.3 · 13 listopada 2026 · Windows x64**
+**Wydanie aplikacji: 1.3 · wspólny runtime TSI: 1.4 · 13 listopada 2026 · Windows x64**
 
 MUZ pomaga uporządkować domowy budżet i sprawy związane z dokumentami. W jednym panelu możesz przejrzeć wydatki, zaplanować stałe płatności i sprawdzić nadchodzące terminy.
 
