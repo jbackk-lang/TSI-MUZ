@@ -28,9 +28,9 @@ Przygotowano pełne archiwum katalogu źródłowego `Pełne/MUZ`. To odrębna, k
 
 Paczka zachowuje zawartość katalogu źródłowego, w tym środowisko Python, biblioteki, cache, dane, modele/wagi oraz zagnieżdżone katalogi `.git`. Nie jest to odchudzona dystrybucja instalacyjna. Z tego powodu archiwum jest duże i może zawierać składniki z własnymi licencjami.
 
-**Pobieranie:** [Pełne wydanie TSI-MUZ — GitHub Releases](https://github.com/jbackk-lang/TSI-MUZ/releases/tag/tsi-muz-full-2026-12-29)
+**Docelowy adres wydania (link będzie aktywny po publikacji zasobów):** [TSI-MUZ — GitHub Releases](https://github.com/jbackk-lang/TSI-MUZ/releases/tag/tsi-muz-full-2026-12-29)
 
-Do wydania dołączone są:
+Po utworzeniu wydania zostaną do niego dołączone:
 - `TSI-MUZ-PELNE.zip` — pełne archiwum;
 - `TSI-MUZ-MANIFEST.csv` — spis plików i metadane;
 - `TSI-MUZ-SHA256.txt` — suma kontrolna archiwum.
