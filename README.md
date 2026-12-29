@@ -49,7 +49,7 @@ Otrzymany hash powinien być zgodny z wartością podaną powyżej i w pliku SHA
 
 - **System:** Windows x64; panel wymaga przeglądarki z obsługą JavaScriptu.
 - **Sprzęt:** uruchomienie panelu sprawdzono na komputerze z Intel Core i5-3470T.
-- **RAM i dysk:** 8 GB RAM, lokalny SSD i co najmniej 5 GB wolnego miejsca to zalecenie orientacyjne, nie formalnie zmierzone minimum. Pełna paczka wymaga dodatkowego miejsca na pobranie i rozpakowanie.
+- **RAM i dysk:** 8 GB RAM, lokalny SSD i co najmniej 8 GB wolnego miejsca to zalecenie orientacyjne, nie formalnie zmierzone minimum. Pełna paczka wymaga dodatkowego miejsca na pobranie i rozpakowanie.
 - **Internet:** podstawowe funkcje działają lokalnie; wyszukiwanie online i usługi zewnętrzne wymagają połączenia.
 
 [Archiwalny opis i wcześniejsze wydania](docs/README-przed-wersja-1.3.md)
