@@ -27,3 +27,14 @@ Demo pozwala filtrować przykładowe wydatki według nazwy lub kwoty i podlicza 
 - Podstawowe funkcje działają lokalnie. Wyszukiwanie online i zewnętrzne usługi wymagają internetu.
 
 [Archiwalny opis i wcześniejsze wydania](docs/README-przed-wersja-1.3.md)
+
+
+## Kod źródłowy TSI 1.4
+
+Wspólny runtime TSI 1.4 oraz kod modułu MUZ są dostępne przez submoduł `tsi_runtime`, przypięty do oficjalnego wydania `tsi-1.4-2026-12-29`. Aby pobrać również ten kod, klonuj z opcją:
+
+```bash
+git clone --recurse-submodules https://github.com/jbackk-lang/TSI-MUZ.git
+```
+
+Szczegóły: [TSI_INTEGRATION_1_4.md](TSI_INTEGRATION_1_4.md).

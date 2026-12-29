@@ -1,0 +1,3 @@
+[submodule "tsi_runtime"]
+	path = tsi_runtime
+	url = https://github.com/jbackk-lang/AI-SI-TSI.git
